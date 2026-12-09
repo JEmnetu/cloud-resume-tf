@@ -35,7 +35,7 @@ resource "aws_s3_bucket" "site_bucket" {
 
   tags = {
     Project = var.project_name
-    Env     = "Dev"
+    Env     = var.environment
   }
 }
 
@@ -156,5 +156,21 @@ resource "aws_route53_record" "site" {
     name                   = aws_cloudfront_distribution.site.domain_name
     zone_id                = aws_cloudfront_distribution.site.hosted_zone_id
     evaluate_target_health = false
+  }
+}
+
+resource "aws_dynamodb_table" "crc_visits_table" {
+  name         = "SiteCounter"
+  billing_mode = "PAY_PER_REQUEST"
+  hash_key     = "Id"
+
+  attribute {
+    name = "Id"
+    type = "S"
+  }
+
+  tags = {
+    Project = var.project_name
+    Env     = var.environment
   }
 }

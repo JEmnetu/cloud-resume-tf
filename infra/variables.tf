@@ -12,3 +12,8 @@ variable "site_domain" {
   type    = string
   default = "resume.jhabte.dev"
 }
+
+variable "environment" {
+  type    = string
+  default = "Dev"
+}
