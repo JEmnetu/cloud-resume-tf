@@ -7,3 +7,8 @@ variable "project_name" {
   type    = string
   default = "Cloud Resume Challenge"
 }
+
+variable "site_domain" {
+  type    = string
+  default = "resume.jhabte.dev"
+}
