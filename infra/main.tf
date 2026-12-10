@@ -174,3 +174,74 @@ resource "aws_dynamodb_table" "crc_visits_table" {
     Env     = var.environment
   }
 }
+
+# Creates IAM role for the lambda service
+resource "aws_iam_role" "lambda_service" {
+  name = "site_counter_lambda"
+  assume_role_policy = jsonencode({
+    Version = "2012-10-17"
+    Statement = [
+      {
+        Action = "sts:AssumeRole"
+        Effect = "Allow"
+        Principal = {
+          Service = "lambda.amazonaws.com"
+        }
+      },
+    ]
+  })
+
+
+  tags = {
+    Project = var.project_name
+    Env     = var.environment
+  }
+}
+
+# Creates logging permission for the role
+resource "aws_iam_role_policy_attachment" "lambda_logs" {
+  role       = aws_iam_role.lambda_service.name
+  policy_arn = "arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+}
+
+resource "aws_iam_role_policy" "lambda_dynamodb" {
+  name = "site-counter-dynamodb"
+  role = aws_iam_role.lambda_service.id
+  policy = jsonencode({
+    Version = "2012-10-17"
+    Statement = [
+      {
+        Effect   = "Allow"
+        Action   = "dynamodb:UpdateItem"
+        Resource = aws_dynamodb_table.crc_visits_table.arn
+      }
+    ]
+  })
+}
+
+data "archive_file" "lambda_zip" {
+  type        = "zip"
+  source_dir  = "${path.module}/../lambda"
+  output_path = "${path.module}/build/lambda.zip"
+  excludes    = ["__pycache__"]
+}
+
+resource "aws_lambda_function" "counter" {
+  function_name    = "site-counter"
+  role             = aws_iam_role.lambda_service.arn
+  runtime          = "python3.13"
+  handler          = "main.lambda_handler"
+  filename         = data.archive_file.lambda_zip.output_path
+  source_code_hash = data.archive_file.lambda_zip.output_base64sha256
+
+  environment {
+    variables = {
+      TABLE_NAME = aws_dynamodb_table.crc_visits_table.name
+    }
+  }
+
+  tags = {
+    Project = var.project_name
+    Env     = var.environment
+  }
+}

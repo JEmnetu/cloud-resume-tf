@@ -1,8 +1,9 @@
 import boto3
 import json
+import os
 
 dynamodb = boto3.resource('dynamodb')
-table = dynamodb.Table('SiteCounter')
+table = dynamodb.Table(os.environ["TABLE_NAME"])
 
 def lambda_handler(event, context):
     result = table.update_item(
@@ -24,4 +25,3 @@ def lambda_handler(event, context):
 if __name__ == "__main__":
     print(lambda_handler({}, None))
 
-    
