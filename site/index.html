@@ -10,7 +10,27 @@
       <div style="text-align: center">
         <h1>Cloud Resume Challenge - AWS</h1>
         <h2>Jacob Habtemariam</h2>
+
+        <h3 id="visit-count">
+          This site has had <span id="count">...</span> visitors
+        </h3>
       </div>
     </section>
+    <script>
+      fetch("https://x4i9g1kc0i.execute-api.us-east-1.amazonaws.com/count", {
+        method: "POST",
+      })
+        .then((res) => {
+          if (!res.ok) throw new Error("request failed");
+          return res.json();
+        })
+        .then((data) => {
+          let span = document.getElementById("count");
+          span.textContent = data.count;
+        })
+        .catch(() => {
+          document.getElementById("visit-count").style.display = "none";
+        });
+    </script>
   </body>
 </html>
