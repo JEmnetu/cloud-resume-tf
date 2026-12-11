@@ -9,3 +9,11 @@ output "cloudfront_domain" {
 output "name_servers" {
   value = aws_route53_zone.site.name_servers
 }
+
+output "api_url" {
+  value = "${aws_apigatewayv2_stage.default.invoke_url}count"
+}
+
+output "distribution_id" {
+  value = aws_cloudfront_distribution.site.id
+}
