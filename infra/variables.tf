@@ -17,3 +17,8 @@ variable "environment" {
   type    = string
   default = "Dev"
 }
+
+variable "github_repo" {
+  type    = string
+  default = "JEmnetu/cloud-resume-tf"
+}
