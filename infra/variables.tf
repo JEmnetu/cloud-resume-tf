@@ -20,5 +20,5 @@ variable "environment" {
 
 variable "github_repo" {
   type    = string
-  default = "JEmnetu/cloud-resume-tf"
+  default = "JEmnetu@52684734/cloud-resume-tf@1488908115"
 }
