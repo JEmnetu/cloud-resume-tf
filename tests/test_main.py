@@ -27,4 +27,4 @@ def test_counter_increments():
     assert data["count"] == 1
 
     result = main.lambda_handler({}, None)
-    assert json.loads(result["body"])["count"] == 6
+    assert json.loads(result["body"])["count"] == 2
