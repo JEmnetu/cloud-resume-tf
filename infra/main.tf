@@ -251,7 +251,7 @@ resource "aws_apigatewayv2_api" "counter" {
   protocol_type = "HTTP"
 
   cors_configuration {
-    allow_origins = ["https://${var.site_domain}", "http://localhost:5500", "http://127.0.0.1:5500"]
+    allow_origins = ["https://${var.site_domain}"]
     allow_methods = ["POST"]
   }
 }

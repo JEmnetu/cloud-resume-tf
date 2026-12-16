@@ -3,19 +3,326 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AWS Cloud Resume Challenge</title>
+    <title>Jacob Habtemariam – Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Full Stack Developer with 5+ years of experience in React, TypeScript, Node.js, Python and AWS. This resume site runs on AWS and is provisioned with Terraform."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Jacob Habtemariam – Full Stack Developer"
+    />
+    <meta
+      property="og:description"
+      content="Full Stack Developer with 5+ years of experience in React, TypeScript, Node.js, Python and AWS. This resume site runs on AWS and is provisioned with Terraform."
+    />
+    <meta property="og:url" content="https://resume.jhabte.dev" />
+
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <section>
-      <div style="text-align: center">
-        <h1>Cloud Resume Challenge - AWS</h1>
-        <h2>Jacob Habtemariam</h2>
-
-        <h3 id="visit-count">
-          This SITE has had <span id="count">...</span> visitors
-        </h3>
+    <header>
+      <h1>Jacob Habtemariam</h1>
+      <div class="contact-info">
+        <a href="https://www.linkedin.com/in/jhabtema/">LinkedIn</a>
+        <a href="https://github.com/JEmnetu">GitHub</a>
       </div>
-    </section>
+    </header>
+
+    <main class="container">
+      <section class="section-block">
+        <h2>Summary</h2>
+        <p>
+          Full Stack Developer with 5+ years of professional experience building
+          and modernizing web applications across the entire stack. Hands-on
+          experience with React, TypeScript, Node.js, Python, and SQL, with a
+          track record of delivering complete solutions from frontend UI to
+          backend APIs and database integrations. Demonstrated AWS experience
+          across deployed production projects spanning serverless architecture,
+          CDN infrastructure, infrastructure as code, and automated CI/CD
+          pipelines.
+        </p>
+      </section>
+
+      <section class="section-block skills">
+        <h2>Technical Skills</h2>
+        <dl>
+          <dt>Languages</dt>
+          <dd>JavaScript, TypeScript, Python, HTML, CSS/SCSS, PHP, SQL</dd>
+
+          <dt>Frameworks &amp; Libraries</dt>
+          <dd>
+            React, Next.js, Node.js/Express, Python/FastAPI, Bootstrap, jQuery,
+            MobX
+          </dd>
+
+          <dt>Backend &amp; Databases</dt>
+          <dd>SQL Server, PostgreSQL, DynamoDB, REST APIs, SQLAlchemy ORM</dd>
+
+          <dt>Cloud &amp; DevOps</dt>
+          <dd>
+            AWS (EC2, RDS, S3, Lambda, CloudFront, API Gateway, DynamoDB, IAM,
+            Route 53, ACM, Amplify, Elastic Beanstalk, VPC), Terraform, Nginx,
+            Git, GitHub Actions, Windows Server/IIS
+          </dd>
+
+          <dt>Tools &amp; Platforms</dt>
+          <dd>
+            WordPress, Figma, Agile/Scrum, Vitest, React Testing Library, pytest
+          </dd>
+        </dl>
+      </section>
+
+      <section class="section-block">
+        <h2>Professional Experience</h2>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>FutureCare Health</h3>
+            <span class="meta">Remote</span>
+          </div>
+          <div class="entry-head">
+            <p class="role">Full Stack Web Developer (Contract)</p>
+            <p class="meta">
+              <time datetime="2025-09">September 2025</time> – Present
+            </p>
+          </div>
+          <ul>
+            <li>
+              Architected and built an internal call tracking and form
+              submission platform from the ground up using Node.js/Express and
+              SQL Server, with vanilla JS/jQuery, HTML and Bootstrap on the
+              frontend, replacing a legacy workflow.
+            </li>
+            <li>
+              Implemented Windows Active Directory authentication via IIS HTTP
+              Platform Handler, resolving user identity and enforcing AD
+              group-based access control.
+            </li>
+            <li>Managed application deployment on Windows Server/IIS.</li>
+            <li>
+              Integrated nodemailer for automated SMTP email notifications
+              within form submission workflows.
+            </li>
+            <li>
+              Leading a parallel intranet redesign: prototyped pages and layouts
+              in Figma, built a responsive frontend in HTML/CSS/Bootstrap, and
+              replaced a manual news publishing workflow with a JSON-driven
+              rendering system.
+            </li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>CodeHunter</h3>
+            <span class="meta">McLean, VA</span>
+          </div>
+          <div class="entry-head">
+            <p class="role">Front End Engineer</p>
+            <p class="meta">
+              <time datetime="2024-04">April 2024</time> –
+              <time datetime="2024-06">June 2024</time>
+            </p>
+          </div>
+          <ul>
+            <li>
+              Built and enhanced features in a React/TypeScript malware analysis
+              application using Material UI and MobX state management.
+            </li>
+            <li>
+              Gained exposure to unit testing practices and Jest in a team
+              environment, contributing to test coverage for new feature
+              changes.
+            </li>
+            <li>
+              Collaborated with engineering team on product requirements and
+              client feedback cycles.
+            </li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Association of Schools &amp; Programs of Public Health</h3>
+            <span class="meta">Washington, D.C.</span>
+          </div>
+          <div class="entry-head">
+            <p class="role">Web Developer II (promoted from Web Developer I)</p>
+            <p class="meta">
+              <time datetime="2021-03">March 2021</time> –
+              <time datetime="2024-04">April 2024</time>
+            </p>
+          </div>
+          <ul>
+            <li>
+              Assumed sole ownership of all frontend development following a
+              team restructuring, independently managing maintenance, feature
+              development, and ticket resolution across the Association's
+              WordPress properties.
+            </li>
+            <li>
+              Led frontend development for the complete redesign of the
+              Association's primary public-facing website using HTML, PHP,
+              JavaScript, CSS/SCSS, and Bootstrap.
+            </li>
+            <li>
+              Delivered enhancements to a React application enabling users to
+              search, compare, and apply to public health degree programs.
+            </li>
+            <li>
+              Began implementing custom Gutenberg blocks as part of a site
+              modernization initiative, leveraging React and the WordPress Block
+              API.
+            </li>
+            <li>
+              Supported tech lead on CI/CD and DevOps workflows including AWS S3
+              and Elastic Beanstalk deployments, gaining foundational exposure
+              to cloud infrastructure and automated deployment pipelines.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section-block">
+        <h2>Projects</h2>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Cloud Resume Challenge (this site)</h3>
+            <span class="meta">
+              Personal Project —
+              <a href="https://github.com/JEmnetu/cloud-resume-tf">Source</a>
+            </span>
+          </div>
+          <p class="role">Terraform, AWS, Python, GitHub Actions</p>
+          <ul>
+            <li>
+              Provisioned the entire site with Terraform, using remote state in
+              S3 with locking: a private S3 bucket served through CloudFront
+              with Origin Access Control, a custom domain delegated to Route 53,
+              and an ACM certificate for HTTPS.
+            </li>
+            <li>
+              Built a visitor counter with a Python Lambda, an API Gateway HTTP
+              API and DynamoDB, using an atomic update to avoid lost counts and
+              a least-privilege IAM role scoped to a single table.
+            </li>
+            <li>
+              Built a GitHub Actions pipeline that runs pytest unit tests
+              (mocked with moto), then syncs the site to S3 and invalidates the
+              CloudFront cache, authenticating to AWS with OIDC so no long-lived
+              credentials are stored.
+            </li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>News Aggregator Web App</h3>
+            <span class="meta">
+              Personal Project —
+              <a href="https://main.d3obvy4n2s2l0g.amplifyapp.com/"
+                >Demo Link</a
+              >
+            </span>
+          </div>
+          <p class="role">React, TypeScript, Python/FastAPI, PostgreSQL, AWS</p>
+          <ul>
+            <li>
+              Built and deployed a full stack news aggregator with
+              React/TypeScript frontend, Python/FastAPI backend, and PostgreSQL
+              database. Features include JWT authentication, category filtering,
+              keyword search, bookmarking, and pagination.
+            </li>
+            <li>
+              Implemented a background job scheduler using APScheduler to fetch
+              and cache articles from an external news API every 60 minutes,
+              keeping the app fast and resilient to API downtime.
+            </li>
+            <li>
+              Designed and deployed production AWS infrastructure including
+              custom VPC with public/private subnets, EC2 behind Nginx with SSL
+              termination, RDS PostgreSQL isolated in a private subnet, and
+              least-privilege security groups, hosted on AWS Amplify with a
+              CI/CD pipeline.
+            </li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>US Gas Price Tracker</h3>
+            <span class="meta">
+              Personal Project —
+
+              <a href="https://gas.jhabte.dev/">Demo Link</a>
+            </span>
+          </div>
+          <p class="role">React, TypeScript, Python, AWS</p>
+          <ul>
+            <li>
+              Built and deployed a full stack gas price tracking app with a
+              React/TypeScript frontend and a Python Lambda backend proxying the
+              US Energy Information Administration (EIA) weekly retail prices
+              API.
+            </li>
+            <li>
+              Designed an interactive PADD region map using a custom SVG
+              implementation, allowing users to click any region and view its
+              historical price trend and variance vs the national average.
+            </li>
+            <li>
+              Implemented in-memory caching in the Lambda function with a
+              24-hour TTL, reducing EIA API calls and achieving a 360x response
+              time improvement on cache hits (1800ms → 5ms).
+            </li>
+            <li>
+              Deployed production AWS infrastructure including S3 static
+              hosting, CloudFront CDN with HTTPS via ACM certificate, and a
+              GitHub Actions CI/CD pipeline for automated builds and cache
+              invalidation.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section-block">
+        <h2>Education</h2>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Johns Hopkins University Coding Bootcamp</h3>
+            <span class="meta">Baltimore, MD</span>
+          </div>
+          <div class="entry-head">
+            <p class="role">Full Stack Web Development Certification</p>
+            <p class="meta"><time datetime="2020-04">April 2020</time></p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>University of Maryland, College Park</h3>
+            <span class="meta">College Park, MD</span>
+          </div>
+          <div class="entry-head">
+            <p class="role">Bachelor of Science, Public Health Science</p>
+            <p class="meta">
+              <time datetime="2017-12">December 2017</time>
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p id="visit-count">
+        This site has had <span id="count">…</span> visitors
+      </p>
+    </footer>
+
     <script>
       fetch("https://x4i9g1kc0i.execute-api.us-east-1.amazonaws.com/count", {
         method: "POST",
@@ -25,8 +332,7 @@
           return res.json();
         })
         .then((data) => {
-          let span = document.getElementById("count");
-          span.textContent = data.count;
+          document.getElementById("count").textContent = data.count;
         })
         .catch(() => {
           document.getElementById("visit-count").style.display = "none";
